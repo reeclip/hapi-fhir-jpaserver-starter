@@ -1,0 +1,262 @@
+{
+  "description": "Human-readable messages for every FHIR OperationOutcome issue code (IssueType value set, http://hl7.org/fhir/ValueSet/issue-type). Keyed by the value found in OperationOutcome.issue.code. 'typicalHttpStatus' is the HTTP status the FHIR server most commonly returns with this issue code; treat it as a hint, not a guarantee.",
+  "source": "http://terminology.hl7.org/CodeSystem/issue-type",
+  "errors": {
+    "invalid": {
+      "code": "invalid",
+      "display": "Invalid Content",
+      "severity": "error",
+      "typicalHttpStatus": 400,
+      "title": "Invalid request",
+      "message": "The content of the request is not valid. Please check the request and try again."
+    },
+    "structure": {
+      "code": "structure",
+      "display": "Structural Issue",
+      "severity": "error",
+      "typicalHttpStatus": 400,
+      "title": "Malformed content",
+      "message": "The content has a structural problem, such as an unexpected element or wrong format. Please verify the format and try again."
+    },
+    "required": {
+      "code": "required",
+      "display": "Required element missing",
+      "severity": "error",
+      "typicalHttpStatus": 400,
+      "title": "Missing required information",
+      "message": "A required field is missing. Please complete all required fields and try again."
+    },
+    "value": {
+      "code": "value",
+      "display": "Element value invalid",
+      "severity": "error",
+      "typicalHttpStatus": 400,
+      "title": "Invalid value",
+      "message": "One or more values are not allowed. Please correct them and try again."
+    },
+    "invariant": {
+      "code": "invariant",
+      "display": "Validation rule failed",
+      "severity": "error",
+      "typicalHttpStatus": 422,
+      "title": "Business rule violation",
+      "message": "The content violates a validation rule. Please review the reported issues and try again."
+    },
+    "security": {
+      "code": "security",
+      "display": "Security Problem",
+      "severity": "error",
+      "typicalHttpStatus": 403,
+      "title": "Security restriction",
+      "message": "This action was blocked by a security restriction."
+    },
+    "login": {
+      "code": "login",
+      "display": "Login Required",
+      "severity": "error",
+      "typicalHttpStatus": 401,
+      "title": "Sign-in required",
+      "message": "You need to sign in to perform this action. Please log in and try again."
+    },
+    "unknown": {
+      "code": "unknown",
+      "display": "Unknown User",
+      "severity": "error",
+      "typicalHttpStatus": 401,
+      "title": "Account not recognized",
+      "message": "Your account could not be identified. Please check your credentials and try again."
+    },
+    "expired": {
+      "code": "expired",
+      "display": "Session Expired",
+      "severity": "error",
+      "typicalHttpStatus": 401,
+      "title": "Session expired",
+      "message": "Your session has expired. Please sign in again to continue."
+    },
+    "forbidden": {
+      "code": "forbidden",
+      "display": "Forbidden",
+      "severity": "error",
+      "typicalHttpStatus": 403,
+      "title": "Access denied",
+      "message": "You do not have permission to perform this action."
+    },
+    "suppressed": {
+      "code": "suppressed",
+      "display": "Information Suppressed",
+      "severity": "warning",
+      "typicalHttpStatus": 200,
+      "title": "Some information hidden",
+      "message": "Some information was withheld from the response due to access rules."
+    },
+    "processing": {
+      "code": "processing",
+      "display": "Processing Failure",
+      "severity": "error",
+      "typicalHttpStatus": 422,
+      "title": "Could not process request",
+      "message": "The request could not be processed. Please review it and try again."
+    },
+    "not-supported": {
+      "code": "not-supported",
+      "display": "Content not supported",
+      "severity": "error",
+      "typicalHttpStatus": 501,
+      "title": "Not supported",
+      "message": "This operation or content is not supported by the server."
+    },
+    "duplicate": {
+      "code": "duplicate",
+      "display": "Duplicate",
+      "severity": "error",
+      "typicalHttpStatus": 409,
+      "title": "Duplicate resource",
+      "message": "A resource matching this request already exists."
+    },
+    "multiple-matches": {
+      "code": "multiple-matches",
+      "display": "Multiple Matches",
+      "severity": "error",
+      "typicalHttpStatus": 412,
+      "title": "Multiple matches found",
+      "message": "The request matched more than one resource, so it could not be completed unambiguously. Please be more specific."
+    },
+    "not-found": {
+      "code": "not-found",
+      "display": "Not Found",
+      "severity": "error",
+      "typicalHttpStatus": 404,
+      "title": "Not found",
+      "message": "The requested resource could not be found. It may have been removed or never existed."
+    },
+    "deleted": {
+      "code": "deleted",
+      "display": "Deleted",
+      "severity": "error",
+      "typicalHttpStatus": 410,
+      "title": "Resource deleted",
+      "message": "This resource has been deleted and is no longer available."
+    },
+    "too-long": {
+      "code": "too-long",
+      "display": "Content Too Long",
+      "severity": "error",
+      "typicalHttpStatus": 413,
+      "title": "Request too large",
+      "message": "The request is larger than the server allows. Please reduce the amount of data and try again."
+    },
+    "code-invalid": {
+      "code": "code-invalid",
+      "display": "Invalid Code",
+      "severity": "error",
+      "typicalHttpStatus": 422,
+      "title": "Invalid code",
+      "message": "A coded value is not valid for its value set. Please choose a valid code and try again."
+    },
+    "extension": {
+      "code": "extension",
+      "display": "Unacceptable Extension",
+      "severity": "error",
+      "typicalHttpStatus": 422,
+      "title": "Unsupported extension",
+      "message": "The content contains an extension that the server does not accept. Please remove or correct it and try again."
+    },
+    "too-costly": {
+      "code": "too-costly",
+      "display": "Operation Too Costly",
+      "severity": "error",
+      "typicalHttpStatus": 403,
+      "title": "Request too expensive",
+      "message": "This request would return too much data or take too long. Please narrow your request and try again."
+    },
+    "business-rule": {
+      "code": "business-rule",
+      "display": "Business Rule Violation",
+      "severity": "error",
+      "typicalHttpStatus": 422,
+      "title": "Business rule violation",
+      "message": "The request conflicts with a business rule. Please review the reported issues and try again."
+    },
+    "conflict": {
+      "code": "conflict",
+      "display": "Edit Version Conflict",
+      "severity": "error",
+      "typicalHttpStatus": 409,
+      "title": "Edit conflict",
+      "message": "The resource was changed by someone else since you loaded it. Please reload and apply your changes again."
+    },
+    "transient": {
+      "code": "transient",
+      "display": "Transient Issue",
+      "severity": "error",
+      "typicalHttpStatus": 500,
+      "title": "Temporary problem",
+      "message": "A temporary problem occurred. Please try again in a moment."
+    },
+    "lock-error": {
+      "code": "lock-error",
+      "display": "Lock Error",
+      "severity": "error",
+      "typicalHttpStatus": 409,
+      "title": "Resource locked",
+      "message": "The resource is currently locked by another process. Please try again shortly."
+    },
+    "no-store": {
+      "code": "no-store",
+      "display": "No Store Available",
+      "severity": "error",
+      "typicalHttpStatus": 500,
+      "title": "Storage unavailable",
+      "message": "The server's storage is temporarily unavailable. Please try again later."
+    },
+    "exception": {
+      "code": "exception",
+      "display": "Exception",
+      "severity": "error",
+      "typicalHttpStatus": 500,
+      "title": "Server error",
+      "message": "Something went wrong on the server. Please try again later, and contact support if the problem persists."
+    },
+    "timeout": {
+      "code": "timeout",
+      "display": "Timeout",
+      "severity": "error",
+      "typicalHttpStatus": 504,
+      "title": "Request timed out",
+      "message": "The request took too long to complete. Please try again."
+    },
+    "incomplete": {
+      "code": "incomplete",
+      "display": "Incomplete Results",
+      "severity": "warning",
+      "typicalHttpStatus": 200,
+      "title": "Incomplete results",
+      "message": "Only part of the requested information could be returned."
+    },
+    "throttled": {
+      "code": "throttled",
+      "display": "Throttled",
+      "severity": "error",
+      "typicalHttpStatus": 429,
+      "title": "Too many requests",
+      "message": "You have made too many requests in a short time. Please wait a moment and try again."
+    },
+    "informational": {
+      "code": "informational",
+      "display": "Informational Note",
+      "severity": "information",
+      "typicalHttpStatus": 200,
+      "title": "Information",
+      "message": "Additional information about the request was provided."
+    },
+    "success": {
+      "code": "success",
+      "display": "Operation Successful",
+      "severity": "information",
+      "typicalHttpStatus": 200,
+      "title": "Success",
+      "message": "The operation completed successfully."
+    }
+  }
+}
